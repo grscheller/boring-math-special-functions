@@ -20,7 +20,7 @@
 
     .. tip::
 
-        For 0 ≤ |z| < 1 you can get away with smaller n
+        For ``0 ≤ |z| < 1`` you can get away with smaller ``n``
         values to reduce the number of computations.
 
 """

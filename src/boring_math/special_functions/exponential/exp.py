@@ -94,7 +94,7 @@ def cexp0(z: complex, /, n: int = min_depth) -> complex:
 
         .. tip::
 
-            Best if |z| <= 1 and n >= 22.
+            Best if ``|z| <= 1`` and n >= 22.
 
     """
     d = float(n)

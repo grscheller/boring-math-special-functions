@@ -20,7 +20,7 @@
 
     .. tip::
 
-        For small |z| you can get away with smaller values of n
+        For small ``|z|`` you can get away with smaller values of n
         to reduce the number of computations.
 
 """
@@ -53,8 +53,8 @@ def csin0(z: complex, /, n: int = depth) -> complex:
 
             Best if
 
-            - n ≥ 20 when |z| ≤ 1
-            - n ≥ 22 when |z| ≤ π
+            - n ≥ 20 when ``|z| ≤ 1``
+            - n ≥ 22 when ``|z| ≤ π``
 
     """
     zsqr = z * z
@@ -79,8 +79,8 @@ def ccos0(z: complex, /, n: int = depth) -> complex:
 
             Best if
 
-            - n ≥ 20 when |z| ≤ 1
-            - n ≥ 22 when |z| ≤ π
+            - n ≥ 20 when ``|z| ≤ 1``
+            - n ≥ 22 when ``|z| ≤ π``
 
     """
     zsqr = z * z
@@ -105,8 +105,8 @@ def ctan0(z: complex, /, n: int = depth) -> complex:
 
             Best if
 
-            - n ≥ 20 when |z| ≤ 1
-            - n ≥ 22 when |z| ≤ π
+            - n ≥ 20 when ``|z| ≤ 1``
+            - n ≥ 22 when ``|z| ≤ π``
 
     """
     try:

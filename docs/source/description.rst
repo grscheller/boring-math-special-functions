@@ -1,7 +1,7 @@
 Description
------------
+===========
 
 .. automodule:: boring_math.special_functions
-    :synopsis:
-    :noindex:
-
+    :no-members:
+    :ignore-module-all:
+    :no-index:
