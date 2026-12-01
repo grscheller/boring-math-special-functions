@@ -14,6 +14,22 @@ See [Semantic Versioning 2.0.0](https://semver.org).
 
 ## Releases and Important Milestones
 
+### PyPI Release 5.1.0 - 2026-12-01
+
+Part of the coordinated boring-math 5.0.0 PyPI release. Start of a
+new rolling release series capped at `>=5.0,<6`. No API changes.
+
+- requires Python 3.14+, PEP 649/749 deferred annotations
+- docstrings brought to the current Sphinx standard, fixed
+  `|z|` rST substitution errors
+- pyproject.toml standardized across the Boring Math and
+  Pythonic FP projects
+- docs now built like the Pythonic FP projects: current and
+  previous PyPI releases published on GH-Pages
+
+Also removed `CHANGELOG.rst`. This will break some PyPI CHANGELOG
+links for previous releases.
+
 ### PyPI Release 5.0.0 - 2026-04-20
 
 First release after restructured boring_math.special_functions package.
